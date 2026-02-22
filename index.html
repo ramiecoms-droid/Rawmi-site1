@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Rawmi</title>
-<meta name="description" content="Dropshipping • Community • Mentorship" />
+<title>RawmiEcom Application</title>
+
 <style>
 :root{
   --bg:#070A10;
@@ -14,7 +14,9 @@
   --blue:#3B82F6;
   --border:rgba(96,165,250,.25);
 }
+
 *{box-sizing:border-box}
+
 body{
   margin:0;
   min-height:100vh;
@@ -24,10 +26,17 @@ body{
   color:var(--text);
   font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
 }
-.wrap{min-height:100vh;display:grid;place-items:center;padding:24px;}
+
+.wrap{
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:24px;
+}
+
 .card{
   width:100%;
-  max-width:440px;
+  max-width:680px;
   background:linear-gradient(180deg, rgba(11,16,32,.95), rgba(7,10,16,.95));
   border-radius:22px;
   padding:26px;
@@ -36,14 +45,19 @@ body{
   text-align:center;
 }
 
-/* Avatar (wrap + zoom) */
 .avatarWrap{
-  width:140px;height:140px;margin:0 auto 14px;border-radius:50%;
-  overflow:hidden;border:2px solid var(--border);
+  width:140px;
+  height:140px;
+  margin:0 auto 14px;
+  border-radius:50%;
+  overflow:hidden;
+  border:2px solid var(--border);
   box-shadow:0 0 35px rgba(59,130,246,.45);
 }
+
 .avatarImg{
-  width:100%;height:100%;
+  width:100%;
+  height:100%;
   object-fit:cover;
   transform:scale(1.18);
   object-position:40% 30%;
@@ -52,7 +66,6 @@ body{
 h1{margin:0;font-size:22px}
 .sub{margin:6px 0 10px;color:var(--muted);font-size:14px}
 
-/* Live counter pill */
 .pill{
   display:inline-flex;
   gap:8px;
@@ -66,131 +79,84 @@ h1{margin:0;font-size:22px}
   font-size:12px;
   margin:0 0 16px;
 }
+
 .dot{
-  width:8px;height:8px;border-radius:50%;
+  width:8px;
+  height:8px;
+  border-radius:50%;
   background:rgba(96,165,250,.85);
   box-shadow:0 0 14px rgba(59,130,246,.65);
+  animation:pulse 1.3s ease-in-out infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(.85); opacity:.75}
+  50%{transform:scale(1.25); opacity:1}
+  100%{transform:scale(.85); opacity:.75}
 }
 
 .box{
   background:rgba(255,255,255,.04);
   border:1px solid rgba(255,255,255,.12);
   border-radius:14px;
-  padding:14px;
-  margin-bottom:14px;
-  font-size:14px;
-  color:rgba(255,255,255,.85);
+  padding:0;
+  margin-top:8px;
+  overflow:hidden;
 }
 
-.links{display:grid;gap:14px}
+.formFrame{
+  width:100%;
+  height:1200px;
+  border:0;
+  background:transparent;
+}
 
-.paypalWrap{display:grid;justify-items:center;gap:8px;margin-top:6px;}
-.pp-DWQL43MRGD9GC{border-radius:14px !important;min-width:100% !important;}
+@media (max-width:520px){
+  .formFrame{ height:1400px; }
+}
 
-.footer{margin-top:16px;font-size:12px;color:rgba(255,255,255,.5);}
+.footer{
+  margin-top:16px;
+  font-size:12px;
+  color:rgba(255,255,255,.5);
+}
 </style>
 </head>
+
 <body>
 <div class="wrap">
   <div class="card">
 
     <div class="avatarWrap">
-      <img src="profile.jpg" class="avatarImg" alt="Rawmi profile" />
+      <img src="profile.jpg" class="avatarImg" />
     </div>
 
-    <h1>Rawmi</h1>
-    <p class="sub">Dropshipping • Community • Mentorship</p>
+    <h1>RawmiEcom</h1>
+    <p class="sub">Mentorship Application</p>
 
-    <div class="pill" id="livePill" title="Updates automatically">
+    <div class="pill">
       <span class="dot"></span>
-      <span id="liveText">Checking Discord…</span>
+      <span>50+ people signed up</span>
     </div>
 
     <div class="box">
-      Join a community of <strong>200+ active members</strong> where you can connect, ask questions,
-      share wins, and learn real dropshipping strategies from people actually doing it.
-    </div>
-
-    <div class="box">
-      <strong>Mentorship:</strong><br>
-      I’ve been dropshipping for over <strong>2+ years</strong> and have generated
-      <strong>well over 6 figures online</strong>. I focus on realistic strategies,
-      consistency, and helping others avoid the mistakes I made early on.
-    </div>
-
-    <div class="links">
-      <!-- PAYPAL CHECKOUT BUT LABELLED "JOIN DISCORD" -->
-      <div class="paypalWrap">
-        <style>
-          .pp-DWQL43MRGD9GC{
-            text-align:center;
-            border:none;
-            border-radius:14px;
-            min-width:100%;
-            padding:0 2rem;
-            height:2.8rem;
-            font-weight:900;
-            background-color:#FFD140;
-            color:#000000;
-            font-family:"Helvetica Neue",Arial,sans-serif;
-            font-size:1rem;
-            cursor:pointer;
-          }
-        </style>
-
-        <form action="https://www.paypal.com/ncp/payment/DWQL43MRGD9GC" method="post" target="_blank" style="width:100%;">
-          <input class="pp-DWQL43MRGD9GC" type="submit" value="Join Discord" />
-        </form>
-
-        <img src="https://www.paypalobjects.com/images/Debit_Credit_APM.svg" alt="cards" style="max-width:220px;opacity:.85"/>
-        <div style="font-size:11px;color:rgba(255,255,255,.55)">Powered by PayPal</div>
-      </div>
+      <iframe
+        class="formFrame"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSfnEpM1Im4Ne5DFGBqIWToAluE5NJb0OWTGv-SmPf0yvSbHpA/viewform?embedded=true">
+        Loading…
+      </iframe>
     </div>
 
     <div class="footer">
-      © <span id="yr"></span> Rawmi
+      © <span id="yr"></span> RawmiEcom
     </div>
+
   </div>
 </div>
 
 <script>
 document.getElementById("yr").textContent = new Date().getFullYear();
-
-// Discord invite code (from your link)
-const INVITE_CODE = "jP4xhhhMww";
-
-// Update pill text
-function setPill(text){
-  document.getElementById("liveText").textContent = text;
-}
-
-async function refreshDiscordCounts(){
-  try{
-    // Discord invite endpoint (with counts)
-    const url = `https://discord.com/api/v10/invites/${INVITE_CODE}?with_counts=true&with_expiration=true`;
-    const res = await fetch(url, { cache: "no-store" });
-    if(!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json();
-
-    const members = data.approximate_member_count;
-    const online = data.approximate_presence_count;
-
-    if(typeof members === "number" && typeof online === "number"){
-      setPill(`${online.toLocaleString()} online • ${members.toLocaleString()} members`);
-    } else if (typeof members === "number"){
-      setPill(`${members.toLocaleString()} members`);
-    } else {
-      setPill("200+ members");
-    }
-  } catch (e){
-    // Some browsers/environments may block CORS for this endpoint.
-    setPill("200+ members");
-  }
-}
-
-// Run now + every 60s
-refreshDiscordCounts();
-setInterval(refreshDiscordCounts, 60_000);
 </script>
+
 </body>
 </html>
